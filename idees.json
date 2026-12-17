@@ -1,0 +1,30 @@
+[
+ {
+  "ordre": 1,
+  "a_faire": "2026-12-17 14h",
+  "idee": "Did you know I started making this game in 2024, I've been polishing it ever since, and it comes out this Friday?",
+  "consigne": "Urgent : la sortie est le VENDREDI 18 DÉCEMBRE 2026. Si la vidéo est faite le 18, dire « today ». Après le 18, transformer en « it's finally out ».",
+  "fait": false
+ },
+ {
+  "ordre": 2,
+  "a_faire": "2026-12-17 16h",
+  "idee": "How to get Jack in Night Show: just AFK in the game's shop. He shows up about once an hour, but he's insanely expensive.",
+  "consigne": "Format astuce. Montrer Jack (marionnette rousse dans sa boîte bleue) : ClipGameplay2.mp4 de 3,4 à 5 s, x 0.74. Ne pas donner de prix.",
+  "fait": false
+ },
+ {
+  "ordre": 3,
+  "a_faire": "2026-12-17 18h",
+  "idee": "I made a horror game with the craziest lore.",
+  "consigne": "Teaser du lore sûr (Henry, Gregory, Mr. Owen, la porte fermée), sans rien dévoiler de la liste interdite.",
+  "fait": false
+ },
+ {
+  "ordre": 4,
+  "a_faire": "2026-12-17 20h",
+  "idee": "How many players could Night Show get if you share this video?",
+  "consigne": "Défi à la communauté, inviter à partager. Ne pas inventer de nombre de joueurs actuel ni de promesse ou de récompense.",
+  "fait": false
+ }
+]
