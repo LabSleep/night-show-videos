@@ -5,5 +5,13 @@
   "hook": "This monster just wants to help you.",
   "psy": "l'incertitude entre ami et menace",
   "creneau": "2026-12-17 10h"
+ },
+ {
+  "date": "2026-12-17",
+  "creneau": "2026-12-17 12h",
+  "sujet": "Le noir amplifie le réflexe de sursaut + manoir, lampe torche, 5 indices, Gregory",
+  "hook": "The dark makes you jump harder!",
+  "psy": "réflexe de sursaut plus fort dans l'obscurité (Grillon et al., 2007, PMC2093988)",
+  "envoi": "Metricool, notification à 12h00"
  }
 ]
