@@ -12,17 +12,9 @@ Lancements 22 min avant chaque créneau ; créneaux : 10, 12, 14, 16, 18, 20 et 
 4. Copie specs/demo.json en specs/<date-heure>.json et adapte-le : une scène toutes les 1 à 2 s, `word` = index du premier mot, `says` = ce mot, tempo 1.35. `frame:true` pour la cinématique. Varie clips, extraits, ordre et transitions (zoom, slide, shake) ; sfx : whoosh, whip, boom (vrais bruitages classiques de la banque Remotion ; n'en fabrique jamais).
 5. `scripts/render.sh specs/x.json out/x.mp4`, puis regarde une planche d'images : pas d'image noire ou figée, sous-titres lisibles, bon perso au bon moment. Corrige avant de continuer.
 6. `scripts/publish_media.sh out/x.mp4 <AAAA-MM-JJ-HHhMM>` met la vidéo en ligne et donne son URL ; vérifie qu'elle répond 200 en `video/mp4`. Fichier de moins de 19 Mo (sinon augmente --crf).
-7. ENVOI : légende courte avec « Discord in bio to play » + 4 à 6 hashtags (#roblox #robloxhorror #horrorgame #nightshow + 1 ou 2 selon le sujet). Puis, dans cet ordre :
-   A. BROUILLON TIKTOK PAR CHROME (si les outils Claude in Chrome sont là et répondent ; un seul essai de connexion, sinon passe à B) :
-      1. `scripts/compress_chrome.sh out/x.mp4 /home/claude/x.mp4`.
-      2. Nouvel onglet sur https://www.tiktok.com/tiktokstudio/content?tab=draft : le compte doit être LabSleep (labsleep), PAS Exoter Market. Mauvais compte ou déconnecté : ne change rien, passe à B. Il faut moins de 30 brouillons (limite TikTok) : sinon passe à B, n'en supprime jamais.
-      3. https://www.tiktok.com/tiktokstudio/upload : file_upload sur l'input de type fichier (ne clique pas sur « Sélectionner des vidéos »). Refuse les « vérifications automatiques » (Annuler), ferme la bulle d'aide.
-      4. Remplace la description par la légende. « Afficher plus », puis active « Contenu généré par IA ».
-      5. Import à 100 % : clique « Enregistrer le brouillon ». JAMAIS « Publier ». Le bouton peut tourner plus d'une minute : c'est normal, ne reclique pas.
-      6. Vérifie dans la liste des brouillons que la vidéo y est, puis ferme tes onglets.
-   B. NOTIFICATION METRICOOL (PC éteint, Chrome fermé ou étape A ratée) : createScheduledPost, TikTok, à l'heure du créneau ou 5 min après maintenant, media = URL de l'étape 6, **autoPublish: false TOUJOURS**, tiktokData.isAigc true, commercialContentOwnBrand true.
-   Une vidéo va par A ou par B, jamais les deux.
-8. Mets à jour idees.json, puis ajoute {date, creneau, sujet, hook, psy, envoi} à historique.json, commit et push sur main (même après un envoi de secours). Résumé court : hook, sujet, légende à copier, envoyée en brouillon ou par Metricool, problèmes.
+7. ENVOI : légende courte avec « Discord in bio to play » + 4 à 6 hashtags (#roblox #robloxhorror #horrorgame #nightshow + 1 ou 2 selon le sujet).
+   NOTIFICATION METRICOOL UNIQUEMENT (LabSleep finit ses vidéos sur son TÉLÉPHONE ; les brouillons faits sur PC n'y apparaissent pas, donc pas de Chrome ni d'IFTTT) : createScheduledPost, TikTok, à l'heure du créneau ou 5 min après maintenant si elle est passée, media = URL de l'étape 6, text = légende, **autoPublish: false TOUJOURS**, tiktokData.isAigc true, commercialContentOwnBrand true.
+8. Mets à jour idees.json, puis ajoute {date, creneau, sujet, hook, psy, envoi} à historique.json, commit et push sur main (même après un envoi de secours). Résumé court : hook, sujet, légende à copier, heure de la notification, problèmes.
 9. RATTRAPAGE : si un créneau déjà passé d'AUJOURD'HUI (10, 12, 14, 16, 18, 20 h) manque dans historique.json et dans Metricool (lancement raté, par exemple limite d'utilisation Claude atteinte), refais les étapes 2 à 8 une fois pour ce créneau. Un seul rattrapage par lancement, le plus ancien d'abord, jamais les jours précédents ni les créneaux d'avant le 17 décembre 2026 à 12 h. Pas de rattrapage s'il reste moins de 3 000 crédits ElevenLabs.
 
 ## Lore sûr
