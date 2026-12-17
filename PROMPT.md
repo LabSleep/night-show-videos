@@ -16,6 +16,7 @@ Lancements 22 min avant chaque créneau ; créneaux : 10, 12, 14, 16, 18, 20 et 
    - SECOURS seulement si IFTTT refuse, ne répond pas, ou s'il reste moins de 18 crédits (get_user_info) : Metricool createScheduledPost, TikTok, 5 min après maintenant, **autoPublish: false TOUJOURS**, tiktokData.isAigc true et commercialContentOwnBrand true. Dis-le dans le résumé.
    - IFTTT n'envoie pas la légende : écris-la dans le résumé, dans un bloc à copier. Courte, avec « Discord in bio to play » + 4 à 6 hashtags : #roblox #horrorgame #robloxhorror #nightshow + 1 ou 2 selon le sujet. Rappelle d'activer l'étiquette « contenu généré par IA » dans TikTok.
 8. Ajoute {date, creneau, sujet, hook, psy, envoi} à historique.json, commit et push sur main (même après un envoi de secours). Résumé court : hook, sujet, légende à copier, crédits IFTTT restants, problèmes.
+9. RATTRAPAGE : si un créneau déjà passé d'AUJOURD'HUI (10, 12, 14, 16, 18, 20 h) manque dans historique.json et dans Metricool (lancement raté, par exemple limite d'utilisation Claude atteinte), refais les étapes 2 à 8 une fois pour ce créneau. Un seul rattrapage par lancement, le plus ancien d'abord, jamais les jours précédents ni les créneaux d'avant le 17 décembre 2026 à 12 h. Pas de rattrapage s'il reste moins de 3 000 crédits ElevenLabs.
 
 ## Lore sûr
 - **Gregory** : bonnet VERT, pull rouge, sourire figé. Il traque le joueur dans le manoir et dit « We just want to help you ». Appelle Owen « Father » dans la cinématique.
