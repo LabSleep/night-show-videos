@@ -39,6 +39,7 @@ for i,s in enumerate(sc):
 os.makedirs('public/images',exist_ok=True)
 ov=[]
 for o in spec.get('overlays',[]):
+    if 'text' in o: ov.append({'text':o['text'],'a':round(out[o['word']]['start']*fps),'d':round(o.get('dur',1)*fps),'top':o.get('top',250)}); continue
     shutil.copy('assets/'+o['img'],'public/images/'+os.path.basename(o['img']))
     ov.append({'src':'images/'+os.path.basename(o['img']),'a':round(out[o['word']]['start']*fps),'d':round(o.get('dur',1)*fps),'w':o.get('width',420),'top':o.get('top',380)})
 json.dump({'words':out,'scenes':res,'overlays':ov,'title':spec.get('title',''),'frames':round(total*fps)},open('props.json','w'))

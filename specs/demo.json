@@ -1,6 +1,6 @@
 {
- "voice": "voix/demo2.mp3",
- "words": "voix/demo2.json",
+ "voice": "voix/demo3.mp3",
+ "words": "voix/demo3.json",
  "tempo": 1.35,
  "maxGap": 0.12,
  "tail": 0.5,
@@ -34,7 +34,7 @@
    "zoom": 1.1,
    "y": 0.2,
    "gamma": 1.15,
-   "sfx": "whoosh2"
+   "sfx": "whip"
   },
   {
    "word": 24,
@@ -75,7 +75,7 @@
    "clip": "Cutscene1.mp4",
    "from": 3.35,
    "gamma": 1.5,
-   "sfx": "whoosh2",
+   "sfx": "whip",
    "frame": true
   },
   {
@@ -118,7 +118,7 @@
    "x": 0.5,
    "gamma": 1.3,
    "speed": 0.8,
-   "sfx": "whoosh2",
+   "sfx": "whip",
    "frame": true
   },
   {
@@ -163,7 +163,7 @@
    "x": 0.52,
    "gamma": 1.35,
    "speed": 0.6,
-   "sfx": "whoosh2",
+   "sfx": "whip",
    "frame": true
   },
   {
@@ -186,6 +186,26 @@
    "sfx": "boom",
    "push": 0.3,
    "frame": true
+  },
+  {
+   "word": 91,
+   "says": "the",
+   "clip": "ZommPersonnageParleZoomer.mp4",
+   "from": 1.5,
+   "zoom": 1.15,
+   "y": 0.25,
+   "gamma": 1.15,
+   "transition": "slide"
+  },
+  {
+   "word": 97,
+   "says": "join",
+   "clip": "MarcheDirectionCamera.mp4",
+   "from": 3.2,
+   "zoom": 1.3,
+   "y": 0.4,
+   "gamma": 1.15,
+   "sfx": "whip"
   }
  ],
  "overlays": [
@@ -202,6 +222,12 @@
    "dur": 0.6,
    "width": 300,
    "top": 220
+  },
+  {
+   "text": "DISCORD IN BIO",
+   "word": 92,
+   "dur": 3,
+   "top": 250
   }
  ]
 }
