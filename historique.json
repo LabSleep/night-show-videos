@@ -46,5 +46,13 @@
   "hook": "How many players could Night Show get?",
   "psy": "aucun (vidéo défi communauté)",
   "envoi": "Metricool, notification à 18h35 (faite en avance à la demande de LabSleep)"
+ },
+ {
+  "date": "2026-12-17",
+  "creneau": "2026-12-17 22h",
+  "sujet": "Gameplay commenté : énigme de l'ordinateur (dossier SECRET verrouillé, indice « read the mail again », fond d'écran au chapeau gribouillé, deux fichiers). Code jamais montré",
+  "hook": "This computer has a locked folder.",
+  "psy": "aucun (gameplay commenté)",
+  "envoi": "Metricool, notification à 22h00"
  }
 ]
