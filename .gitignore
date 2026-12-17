@@ -1,0 +1,6 @@
+node_modules/
+public/build/
+public/images/
+props.json
+out/
+voix/*.mp3
