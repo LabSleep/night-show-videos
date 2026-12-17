@@ -42,11 +42,17 @@ def cells(ws):
 def check(spec_path,used):
     stem=os.path.splitext(os.path.basename(spec_path))[0]
     if not stem.startswith('20'): return  # demo / essais
-    mine=cells(used[1:])  # la 1re scene (LabSleep qui ouvre) est toujours la meme famille de plans
+    mine=cells(used)
+    AV=('ZommPersonnageParleZoomer.mp4','PersonnageQuiParleClip.mp4')
+    av=[u for u in used if u[0] in AV]
     prev=past(spec_path)
     clips={u[0] for u in used}
     msg=[]
     if len(clips)<MIN_CLIPS: msg.append(f'seulement {len(clips)} clips differents (minimum {MIN_CLIPS})')
+    if used and used[0][0] in AV: msg.append("la video s'ouvre sur l'avatar qui parle : ouvre sur un vrai plan de jeu")
+    if len(av)>1: msg.append(f"{len(av)} plans de l'avatar qui parle (maximum 1)")
+    if av and prev and any(u[0] in AV for u in windows(prev[0])) and len(windows(prev[0]))>0 and os.path.exists('usage/'+os.path.splitext(os.path.basename(prev[0]))[0]+'.json'):
+        msg.append("l'avatar qui parle etait deja dans la video precedente : pas d'avatar cette fois")
     if prev and mine:
         p1=cells(windows(prev[0])); p2=p1|(cells(windows(prev[1])) if len(prev)>1 else set())
         r1=len(mine&p1)/len(mine); r2=len(mine&p2)/len(mine)
