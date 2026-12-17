@@ -1,7 +1,7 @@
 # Night Show : une vidéo TikTok par lancement (compte labsleepstudio, Metricool brand 4182833)
 Lancements 22 min avant chaque créneau ; créneaux : 10, 12, 14, 16, 18, 20 et 22 h (Paris). Une seule vidéo par lancement. Tout en ANGLAIS.
 
-0. Si historique.json contient déjà une entrée avec le `creneau` de ce lancement (AAAA-MM-JJ HHh), arrête-toi. Sinon, regarde les stats TikTok des derniers jours avec Metricool (getAnalyticsAvailableMetrics puis getAnalyticsDataByMetrics, brand 4182833) : inspire-toi des sujets et hooks qui marchent le mieux. Pas de données : continue.
+0. Si historique.json contient déjà une entrée avec le `creneau` de ce lancement (AAAA-MM-JJ HHh), ou si Metricool getScheduledPosts montre déjà un post à l'heure de ce créneau, arrête-toi. Sinon, regarde les stats TikTok des derniers jours avec Metricool (getAnalyticsAvailableMetrics puis getAnalyticsDataByMetrics, brand 4182833) : inspire-toi des sujets et hooks qui marchent le mieux. Pas de données : continue.
 1. `npm ci`. Lis historique.json (sujets et hooks déjà faits : ne jamais répéter) et regarde les clips d'assets/clips (planche d'images ffmpeg pour tout nouveau clip).
 2. Script de 70 à 90 mots, ton excité et nerveux, en alternant LORE et PSYCHOLOGIE DE L'HORREUR.
    - Hook choc en moins de 8 mots. LabSleep (l'avatar à couronne) ouvre TOUJOURS la vidéo et se présente vite, puis gameplay et cinématique. Fin OBLIGATOIRE, dite par la voix : « The Discord is in my bio. Join it to play! », avec l'overlay texte DISCORD IN BIO.
