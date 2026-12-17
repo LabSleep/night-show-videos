@@ -1,0 +1,267 @@
+{
+ "voice": "voix/2026-12-17-14h00.mp3",
+ "words": "voix/2026-12-17-14h00.json",
+ "tempo": 1.35,
+ "maxGap": 0.12,
+ "tail": 0.5,
+ "scenes": [
+  {
+   "word": 0,
+   "says": "i",
+   "clip": "MarcheDirectionCamera.mp4",
+   "from": 1.5,
+   "gamma": 1.15,
+   "zoom": 1.25,
+   "y": 0.3,
+   "push": 0.2
+  },
+  {
+   "word": 7,
+   "says": "and",
+   "clip": "Cutscene1.mp4",
+   "from": 5.45,
+   "frame": true,
+   "gamma": 1.4,
+   "speed": 0.45,
+   "x": 0.5,
+   "transition": "shake",
+   "sfx": "boom"
+  },
+  {
+   "word": 12,
+   "says": "this",
+   "clip": "PersonnageQuiParleClip.mp4",
+   "from": 1.2,
+   "gamma": 1.15,
+   "zoom": 1.6,
+   "y": 0.45,
+   "sfx": "whip"
+  },
+  {
+   "word": 14,
+   "says": "i'm",
+   "clip": "ZommPersonnageParleZoomer.mp4",
+   "from": 3.2,
+   "gamma": 1.15,
+   "zoom": 1.15,
+   "y": 0.22,
+   "transition": "slide"
+  },
+  {
+   "word": 19,
+   "says": "night",
+   "clip": "ClipGameplay2.mp4",
+   "from": 18.0,
+   "zoom": 1.05,
+   "y": 0.3,
+   "gamma": 1.6,
+   "contrast": 1.15,
+   "sfx": "whip"
+  },
+  {
+   "word": 22,
+   "says": "horror",
+   "clip": "ClipGameplay2.mp4",
+   "from": 13.8,
+   "zoom": 1.05,
+   "y": 0.3,
+   "gamma": 1.6,
+   "contrast": 1.15
+  },
+  {
+   "word": 26,
+   "says": "i've",
+   "clip": "MarcheDirectionCamera.mp4",
+   "from": 3.4,
+   "gamma": 1.15,
+   "zoom": 1.45,
+   "y": 0.3,
+   "transition": "slide"
+  },
+  {
+   "word": 32,
+   "says": "the",
+   "clip": "ClipGameplay2.mp4",
+   "from": 11.0,
+   "zoom": 1.05,
+   "y": 0.3,
+   "gamma": 1.6,
+   "contrast": 1.15,
+   "speed": 1.1,
+   "transition": "shake",
+   "sfx": "boom"
+  },
+  {
+   "word": 34,
+   "says": "the",
+   "clip": "ClipGameplay2.mp4",
+   "from": 6.2,
+   "zoom": 1.05,
+   "y": 0.3,
+   "gamma": 1.9,
+   "contrast": 1.15,
+   "sfx": "whip"
+  },
+  {
+   "word": 36,
+   "says": "the",
+   "clip": "ClipGameplay2.mp4",
+   "from": 3.75,
+   "zoom": 1.05,
+   "y": 0.3,
+   "gamma": 1.6,
+   "contrast": 1.15,
+   "x": 0.74,
+   "speed": 0.55,
+   "transition": "slide",
+   "push": 0.2
+  },
+  {
+   "word": 43,
+   "says": "for",
+   "clip": "Cutscene1.mp4",
+   "from": 1.45,
+   "frame": true,
+   "gamma": 1.4,
+   "speed": 0.7,
+   "sfx": "whip"
+  },
+  {
+   "word": 46,
+   "says": "and",
+   "clip": "Cutscene1.mp4",
+   "from": 2.2,
+   "frame": true,
+   "gamma": 1.4,
+   "speed": 0.5,
+   "x": 0.45,
+   "transition": "shake",
+   "sfx": "boom"
+  },
+  {
+   "word": 51,
+   "says": "that",
+   "clip": "Cutscene1.mp4",
+   "from": 7.74,
+   "frame": true,
+   "gamma": 1.4,
+   "speed": 0.33
+  },
+  {
+   "word": 55,
+   "says": "we",
+   "clip": "Cutscene1.mp4",
+   "from": 3.3,
+   "frame": true,
+   "gamma": 1.4,
+   "speed": 0.6,
+   "transition": "slide"
+  },
+  {
+   "word": 59,
+   "says": "help",
+   "clip": "Cutscene1.mp4",
+   "from": 8.05,
+   "frame": true,
+   "gamma": 1.4,
+   "speed": 0.4,
+   "x": 0.48,
+   "transition": "shake",
+   "sfx": "boom",
+   "push": 0.25
+  },
+  {
+   "word": 61,
+   "says": "so",
+   "clip": "ZommPersonnageParleZoomer.mp4",
+   "from": 5.2,
+   "gamma": 1.15,
+   "zoom": 1.35,
+   "y": 0.3,
+   "sfx": "whip"
+  },
+  {
+   "word": 65,
+   "says": "find",
+   "clip": "ClipGameplay2.mp4",
+   "from": 16.3,
+   "zoom": 1.05,
+   "y": 0.3,
+   "gamma": 1.6,
+   "contrast": 1.15,
+   "speed": 1.2,
+   "transition": "slide"
+  },
+  {
+   "word": 72,
+   "says": "this",
+   "clip": "Cutscene1.mp4",
+   "from": 4.5,
+   "frame": true,
+   "gamma": 1.4,
+   "speed": 0.6,
+   "x": 0.48,
+   "sfx": "whip"
+  },
+  {
+   "word": 74,
+   "says": "the",
+   "clip": "Cutscene1.mp4",
+   "from": 6.3,
+   "frame": true,
+   "gamma": 1.4,
+   "speed": 0.6,
+   "x": 0.45,
+   "transition": "shake",
+   "sfx": "boom"
+  },
+  {
+   "word": 77,
+   "says": "the",
+   "clip": "ZommPersonnageParleZoomer.mp4",
+   "from": 0.6,
+   "gamma": 1.15,
+   "zoom": 1.2,
+   "y": 0.25,
+   "transition": "slide"
+  },
+  {
+   "word": 83,
+   "says": "join",
+   "clip": "PersonnageQuiParleClip.mp4",
+   "from": 3.4,
+   "gamma": 1.15,
+   "zoom": 1.75,
+   "y": 0.4,
+   "sfx": "whip"
+  }
+ ],
+ "overlays": [
+  {
+   "text": "OUT FRIDAY",
+   "word": 12,
+   "dur": 0.9,
+   "top": 130
+  },
+  {
+   "img": "images/GameLogo.png",
+   "word": 19,
+   "dur": 1,
+   "width": 430,
+   "top": 170
+  },
+  {
+   "img": "images/RobloxLogo.png",
+   "word": 25,
+   "dur": 0.6,
+   "width": 300,
+   "top": 220
+  },
+  {
+   "text": "DISCORD IN BIO",
+   "word": 78,
+   "dur": 3,
+   "top": 250
+  }
+ ]
+}
