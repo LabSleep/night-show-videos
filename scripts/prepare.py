@@ -1,7 +1,7 @@
 """usage: prepare.py specs/x.json -> public/build/{voice.wav,scene*.mp4}, props.json
 Resserre les silences, accelere la voix, coupe les clips en 9:16.
 Refuse un montage qui reprend trop les memes passages que la video precedente (voir clip_usage.py)."""
-import json,subprocess,sys,os,shutil
+import json,subprocess,sys,os,shutil,re
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import clip_usage
 spec=json.load(open(sys.argv[1])); words=json.load(open(spec['words'])); B='public/build'
@@ -56,9 +56,15 @@ clip_usage.check(sys.argv[1],used)
 os.makedirs('public/images',exist_ok=True)
 ov=[]
 for o in spec.get('overlays',[]):
+    if 'layer' in o: ov.append({'layer':o['layer'],'opacity':o.get('opacity',.6),'a':round(out[o['word']]['start']*fps),'d':round(o.get('dur',.4)*fps)}); continue
     if 'fx' in o: ov.append({'fx':o['fx'],'a':round(out[o['word']]['start']*fps),'d':round(o.get('dur',.3)*fps)}); continue
     if 'text' in o: ov.append({'text':o['text'],'a':round(out[o['word']]['start']*fps),'d':round(o.get('dur',1)*fps),'top':o.get('top',250)}); continue
     shutil.copy('assets/'+o['img'],'public/images/'+os.path.basename(o['img']))
+    # l'image doit illustrer ce qui est dit (mot de la phrase a +/- 2 mots)
+    cat=json.load(open('assets/images/catalogue.json'))['images'].get(os.path.basename(o['img']))
+    near=' '.join(out[j]['text'] for j in range(max(0,o['word']-2),min(len(out),o['word']+3))).lower()
+    if cat and not any(k in re.findall(r"[a-z']+",near) for k in cat['mots']):
+        sys.exit(f"IMAGE HORS SUJET : {o['img']} ({cat['montre']}) sur « {near} ». Elle doit illustrer ce qui est dit : choisis le bon mot, une autre image, ou aucune image.")
     ov.append({'src':'images/'+os.path.basename(o['img']),'a':round(out[o['word']]['start']*fps),'d':round(o.get('dur',1)*fps),'w':o.get('width',420),'top':o.get('top',380),'left':o.get('left'),'anim':o.get('anim','pop'),'rot':o.get('rot',0),'round':o.get('round')})
-json.dump({'words':out,'scenes':res,'overlays':ov,'title':spec.get('title',''),'frames':round(total*fps)},open('props.json','w'))
+json.dump({'words':out,'scenes':res,'overlays':ov,'ambiance':spec.get('ambiance'),'title':spec.get('title',''),'frames':round(total*fps)},open('props.json','w'))
 print('duree',round(total,2),'s')

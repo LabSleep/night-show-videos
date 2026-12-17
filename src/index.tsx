@@ -1,5 +1,5 @@
 import React from "react";
-import {registerRoot,Composition,AbsoluteFill,OffthreadVideo,Audio,Img,Sequence,staticFile,useCurrentFrame,spring,interpolate} from "remotion";
+import {registerRoot,Composition,AbsoluteFill,OffthreadVideo,Audio,Img,Sequence,Loop,staticFile,useCurrentFrame,spring,interpolate} from "remotion";
 import "@fontsource/montserrat/latin-800.css";
 const F="Montserrat, Arial, sans-serif";
 // contour noir propre : trait derriere le remplissage blanc (style des sous-titres : NE PAS CHANGER)
@@ -48,6 +48,7 @@ const Split:React.FC<{s:any}>=({s})=>{const f=useCurrentFrame();const p=interpol
 
 // overlays : images (anim pop, slide, drop, spin, shake), texte (meme style), effets (flash, redpulse)
 const Pop:React.FC<{o:any}>=({o})=>{const f=useCurrentFrame();const p=spring({frame:f,fps:30,config:{damping:11,stiffness:220}});const q=interpolate(f,[o.d-5,o.d],[1,0],cl);
+ if(o.layer)return <AbsoluteFill style={{mixBlendMode:blend(o.layer),opacity:(o.opacity??.6)*q}}><OffthreadVideo src={staticFile(`fx/${o.layer}.mp4`)} muted style={{width:"100%",height:"100%",objectFit:"cover"}}/></AbsoluteFill>;
  if(o.fx==="flash")return <AbsoluteFill style={{background:"#fff",opacity:interpolate(f,[0,o.d],[.85,0],cl)}}/>;
  if(o.fx==="redpulse")return <AbsoluteFill style={{background:"radial-gradient(circle at 50% 50%,transparent 35%,rgba(160,0,0,.75))",opacity:(.55+.45*Math.sin(f*.5))*q}}/>;
  const a=o.anim||"pop";let tr=`scale(${p*q})`;
@@ -61,10 +62,13 @@ const Pop:React.FC<{o:any}>=({o})=>{const f=useCurrentFrame();const p=spring({fr
 const Word:React.FC<{t:string}>=({t})=>{const f=useCurrentFrame();const p=spring({frame:f,fps:30,config:{damping:13,stiffness:320}});
  return <div style={{position:"absolute",top:1290,width:"100%",...stroke(20),fontSize:t.length>11?104:128,lineHeight:1.1,transform:`scale(${.72+.28*p})`}}>{t}</div>};
 const OVERLAP=new Set(["slide","whip","drop","iris","spin"]);
-const V:React.FC<any>=({words,scenes,overlays})=><AbsoluteFill style={{background:"#000"}}>
+const blend=(n:string):any=>/^(fumee|etincelles)/.test(n)?"screen":"overlay";
+const Amb:React.FC<{a:any}>=({a})=><AbsoluteFill style={{mixBlendMode:blend(a.src),opacity:a.opacity??.45}}><Loop durationInFrames={170}><OffthreadVideo src={staticFile(`fx/${a.src}.mp4`)} muted style={{width:"100%",height:"100%",objectFit:"cover"}}/></Loop></AbsoluteFill>;
+const V:React.FC<any>=({words,scenes,overlays,ambiance})=><AbsoluteFill style={{background:"#000"}}>
  {scenes.map((s:any,i:number)=><Sequence key={i} from={s.a} durationInFrames={s.b-s.a+(i+1<scenes.length&&OVERLAP.has(scenes[i+1].t)?10:0)}><Scene s={s} first={i===0}/></Sequence>)}
+ {ambiance?<Amb a={ambiance}/>:null}
  <AbsoluteFill style={{background:"radial-gradient(circle at 50% 45%,transparent 55%,rgba(0,0,0,.5))"}}/>
- {overlays.map((o:any,i:number)=><Sequence key={"o"+i} from={o.a} durationInFrames={o.d}><Pop o={o}/>{o.fx?null:<Audio src={staticFile("sfx/pop.wav")} volume={.45}/>}</Sequence>)}
+ {overlays.map((o:any,i:number)=><Sequence key={"o"+i} from={o.a} durationInFrames={o.d}><Pop o={o}/>{o.fx||o.layer?null:<Audio src={staticFile("sfx/pop.wav")} volume={.45}/>}</Sequence>)}
  {words.map((w:any,i:number)=>{const a=Math.round(w.start*30);const b=i+1<words.length?Math.round(words[i+1].start*30):Math.round(w.end*30)+10;return b>a?<Sequence key={"w"+i} from={a} durationInFrames={b-a}><Word t={w.text.replace(/["“”]/g,"").replace(/[.,:!]+$/,"")}/></Sequence>:null})}
  {scenes.map((s:any,i:number)=>i&&s.sfx&&s.sfx!=="none"?<Sequence key={"x"+i} from={Math.max(0,s.a-(s.sfx==="boom"?0:1))}><Audio src={staticFile(`sfx/${s.sfx}.wav`)} volume={s.sfx==="boom"?.45:.6}/></Sequence>:null)}
  <Audio src={staticFile("build/voice.wav")}/></AbsoluteFill>;

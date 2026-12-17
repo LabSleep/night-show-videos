@@ -1,0 +1,142 @@
+{
+ "images": {
+  "Banner2.png": {
+   "montre": "le présentateur au micro + titre Night Show",
+   "mots": [
+    "night",
+    "show",
+    "game",
+    "play",
+    "out",
+    "tomorrow",
+    "today",
+    "friday",
+    "release",
+    "launch",
+    "host",
+    "showman",
+    "presenter"
+   ]
+  },
+  "GameLogo.png": {
+   "montre": "logo du jeu (clown aux ballons)",
+   "mots": [
+    "night",
+    "show",
+    "game",
+    "play",
+    "out",
+    "tomorrow",
+    "today",
+    "friday",
+    "release",
+    "launch",
+    "clown",
+    "balloon",
+    "balloons"
+   ]
+  },
+  "GameLogo2.png": {
+   "montre": "logo du jeu (silhouette au chapeau haut-de-forme)",
+   "mots": [
+    "night",
+    "show",
+    "game",
+    "play",
+    "out",
+    "tomorrow",
+    "today",
+    "friday",
+    "release",
+    "launch",
+    "hat"
+   ]
+  },
+  "ImageBannerGame.png": {
+   "montre": "pièce sombre du manoir avec une marionnette jaune assise",
+   "mots": [
+    "puppet",
+    "puppets",
+    "doll",
+    "dolls",
+    "room",
+    "rooms",
+    "mansion",
+    "house",
+    "toy",
+    "toys"
+   ]
+  },
+  "JackIcon.png": {
+   "montre": "Jack, la marionnette dans sa boîte bleue (objet de la boutique)",
+   "mots": [
+    "jack",
+    "box",
+    "puppet",
+    "item",
+    "items"
+   ]
+  },
+  "RobloxLogo.png": {
+   "montre": "logo Roblox",
+   "mots": [
+    "roblox"
+   ]
+  },
+  "ShopIcon.png": {
+   "montre": "icône de la boutique",
+   "mots": [
+    "shop",
+    "store",
+    "buy",
+    "bought",
+    "coins",
+    "afk",
+    "price",
+    "expensive"
+   ]
+  },
+  "Sneak2.png": {
+   "montre": "le lobby du cirque (chapiteau)",
+   "mots": [
+    "circus",
+    "lobby",
+    "tent",
+    "stage",
+    "spawn",
+    "start",
+    "starts"
+   ]
+  },
+  "StudioLogo.jpg": {
+   "montre": "logo LabSleep Studio",
+   "mots": [
+    "labsleep",
+    "studio",
+    "made",
+    "making",
+    "built",
+    "build",
+    "developer",
+    "dev",
+    "coded",
+    "scripted"
+   ]
+  }
+ },
+ "textures": {
+  "fumee-douce": "fumée légère : ambiance générale, cinématiques",
+  "fumee-montante": "fumée qui monte : couloirs, attente",
+  "fumee-blanche": "fumée épaisse : apparition, révélation",
+  "fumee-nb": "fumée en noir et blanc : flashback, histoire",
+  "fumee-bleue": "fumée bleue : scène froide, nuit (avec grade cold)",
+  "grain-film": "grain de film : souvenir, lore, devlog",
+  "grain-film-gros": "gros grain : vieux film, passé",
+  "grain-film-vieux": "vieux film abîmé : histoire du manoir",
+  "glitch-tv": "glitch télé : bug, erreur, ordinateur, mot de passe",
+  "parasites-nb": "parasites noir et blanc : coupure brutale, peur (0,3 à 0,5 s)",
+  "parasites-pixels": "parasites pixelisés : écran, caméra, bug (0,3 à 0,5 s)",
+  "etincelles": "étincelles : danger, lampe torche, électricité"
+ },
+ "source_textures": "Mixkit (licence gratuite Mixkit, usage commercial autorisé, sans attribution). Originaux sur le PC : LabSleepStudio/_ambiance"
+}
