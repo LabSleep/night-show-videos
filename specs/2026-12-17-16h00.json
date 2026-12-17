@@ -1,0 +1,308 @@
+{
+ "voice": "voix/2026-12-17-16h00.mp3",
+ "words": "voix/2026-12-17-16h00.json",
+ "tempo": 1.35,
+ "maxGap": 0.12,
+ "tail": 0.5,
+ "scenes": [
+  {
+   "word": 0,
+   "says": "want",
+   "clip": "PersonnageQuiParleClip.mp4",
+   "from": 0.4,
+   "gamma": 1.15,
+   "zoom": 1.5,
+   "y": 0.45,
+   "push": 0.2
+  },
+  {
+   "word": 5,
+   "says": "go",
+   "clip": "ZommPersonnageParleZoomer.mp4",
+   "from": 1.2,
+   "gamma": 1.15,
+   "zoom": 1.3,
+   "y": 0.28,
+   "transition": "shake",
+   "sfx": "boom"
+  },
+  {
+   "word": 7,
+   "says": "yeah",
+   "clip": "MarcheDirectionCamera.mp4",
+   "from": 2.3,
+   "gamma": 1.15,
+   "zoom": 1.3,
+   "y": 0.3,
+   "sfx": "whip"
+  },
+  {
+   "word": 11,
+   "says": "i",
+   "clip": "ClipGameplay2.mp4",
+   "zoom": 1.05,
+   "y": 0.3,
+   "gamma": 1.6,
+   "contrast": 1.15,
+   "from": 12.3,
+   "speed": 1.1,
+   "transition": "slide"
+  },
+  {
+   "word": 17,
+   "says": "and",
+   "clip": "ClipGameplay2.mp4",
+   "zoom": 1.05,
+   "y": 0.3,
+   "gamma": 1.6,
+   "contrast": 1.15,
+   "from": 19.2
+  },
+  {
+   "word": 21,
+   "says": "walk",
+   "clip": "PersonnageQuiParleClip.mp4",
+   "from": 1.5,
+   "gamma": 1.15,
+   "zoom": 1.0,
+   "y": 0.5,
+   "x": 0.51,
+   "transition": "slide",
+   "push": 0.04
+  },
+  {
+   "word": 25,
+   "says": "and",
+   "clip": "PersonnageQuiParleClip.mp4",
+   "from": 2.6,
+   "gamma": 1.15,
+   "zoom": 1.3,
+   "y": 0.5,
+   "sfx": "whip"
+  },
+  {
+   "word": 29,
+   "says": "don't",
+   "clip": "PersonnageQuiParleClip.mp4",
+   "from": 3.6,
+   "gamma": 1.15,
+   "zoom": 1.8,
+   "y": 0.42,
+   "transition": "shake",
+   "sfx": "boom"
+  },
+  {
+   "word": 31,
+   "says": "don't",
+   "clip": "ZommPersonnageParleZoomer.mp4",
+   "from": 5.9,
+   "gamma": 1.15,
+   "zoom": 1.6,
+   "y": 0.3,
+   "transition": "shake",
+   "sfx": "boom",
+   "speed": 0.7
+  },
+  {
+   "word": 33,
+   "says": "about",
+   "clip": "ClipGameplay2.mp4",
+   "zoom": 1.05,
+   "y": 0.3,
+   "gamma": 1.6,
+   "contrast": 1.15,
+   "from": 17.2,
+   "transition": "slide"
+  },
+  {
+   "word": 37,
+   "says": "jack",
+   "clip": "ClipGameplay2.mp4",
+   "zoom": 1.05,
+   "y": 0.3,
+   "gamma": 1.6,
+   "contrast": 1.15,
+   "from": 3.84,
+   "speed": 0.7,
+   "x": 0.74,
+   "transition": "shake",
+   "sfx": "boom"
+  },
+  {
+   "word": 40,
+   "says": "the",
+   "clip": "ClipGameplay2.mp4",
+   "zoom": 1.15,
+   "y": 0.2,
+   "gamma": 1.6,
+   "contrast": 1.15,
+   "from": 3.95,
+   "speed": 0.5,
+   "x": 0.725,
+   "push": 0.08,
+   "sfx": "whip"
+  },
+  {
+   "word": 48,
+   "says": "but",
+   "clip": "ClipGameplay2.mp4",
+   "zoom": 1.05,
+   "y": 0.3,
+   "gamma": 1.6,
+   "contrast": 1.15,
+   "from": 6.2,
+   "transition": "slide"
+  },
+  {
+   "word": 50,
+   "says": "he",
+   "clip": "ClipGameplay2.mp4",
+   "zoom": 1.0,
+   "y": 0.3,
+   "gamma": 1.6,
+   "contrast": 1.15,
+   "from": 4.0,
+   "speed": 0.42,
+   "x": 0.745,
+   "transition": "shake",
+   "sfx": "boom",
+   "push": 0.15
+  },
+  {
+   "word": 54,
+   "says": "so",
+   "clip": "ZommPersonnageParleZoomer.mp4",
+   "from": 3.0,
+   "gamma": 1.15,
+   "zoom": 1.2,
+   "y": 0.25,
+   "sfx": "whip"
+  },
+  {
+   "word": 60,
+   "says": "and",
+   "clip": "ClipGameplay2.mp4",
+   "zoom": 1.05,
+   "y": 0.3,
+   "gamma": 1.6,
+   "contrast": 1.15,
+   "from": 9.4,
+   "speed": 1.1,
+   "transition": "slide"
+  },
+  {
+   "word": 64,
+   "says": "trade",
+   "clip": "Cutscene1.mp4",
+   "from": 1.45,
+   "frame": true,
+   "gamma": 1.4,
+   "speed": 0.6,
+   "x": 0.5,
+   "sfx": "whip"
+  },
+  {
+   "word": 68,
+   "says": "for",
+   "clip": "Cutscene1.mp4",
+   "from": 8.05,
+   "frame": true,
+   "gamma": 1.4,
+   "speed": 0.45,
+   "x": 0.48,
+   "transition": "shake",
+   "sfx": "boom",
+   "push": 0.25
+  },
+  {
+   "word": 71,
+   "says": "so",
+   "clip": "Cutscene1.mp4",
+   "from": 6.3,
+   "frame": true,
+   "gamma": 1.4,
+   "speed": 0.6,
+   "x": 0.45,
+   "transition": "slide"
+  },
+  {
+   "word": 75,
+   "says": "the",
+   "clip": "ClipGameplay2.mp4",
+   "zoom": 1.05,
+   "y": 0.3,
+   "gamma": 1.6,
+   "contrast": 1.15,
+   "from": 14.6,
+   "speed": 1.2,
+   "sfx": "whip"
+  },
+  {
+   "word": 79,
+   "says": "the",
+   "clip": "MarcheDirectionCamera.mp4",
+   "from": 3.5,
+   "gamma": 1.15,
+   "zoom": 1.2,
+   "y": 0.3,
+   "transition": "slide"
+  },
+  {
+   "word": 85,
+   "says": "join",
+   "clip": "ZommPersonnageParleZoomer.mp4",
+   "from": 0.3,
+   "gamma": 1.15,
+   "zoom": 1.4,
+   "y": 0.3,
+   "sfx": "whip"
+  }
+ ],
+ "overlays": [
+  {
+   "text": "GO AFK",
+   "word": 5,
+   "dur": 1,
+   "top": 170
+  },
+  {
+   "img": "images/GameLogo.png",
+   "word": 11,
+   "dur": 0.8,
+   "width": 430,
+   "top": 170
+  },
+  {
+   "img": "images/ShopIcon.png",
+   "word": 22,
+   "dur": 0.9,
+   "width": 380,
+   "top": 230
+  },
+  {
+   "text": "1x PER HOUR",
+   "word": 34,
+   "dur": 0.8,
+   "top": 230
+  },
+  {
+   "img": "images/JackIcon.png",
+   "word": 44,
+   "dur": 0.8,
+   "width": 340,
+   "top": 150
+  },
+  {
+   "text": "TOMORROW",
+   "word": 77,
+   "dur": 0.7,
+   "top": 230
+  },
+  {
+   "text": "DISCORD IN BIO",
+   "word": 80,
+   "dur": 3,
+   "top": 250
+  }
+ ]
+}
