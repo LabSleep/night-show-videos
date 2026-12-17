@@ -33,7 +33,10 @@ Lancements 22 min avant chaque créneau ; créneaux : 10, 12, 14, 16, 18, 20 et 
 ## Diversité des sujets (demande de LabSleep)
 - INTERDIT : réciter les répliques des monstres (« We just want to help you », « Let the show begin! », « Locked. Someone is in there… », « Father », la berceuse de Daisy…). Elles ont été trop utilisées. Exception : une idée de LabSleep qui la demande.
 - Ne refais pas un teaser « Gregory / Owen / porte fermée ». Un personnage ne peut être le sujet principal que s'il ne l'a pas été dans les 3 dernières vidéos de historique.json ; ne cite pas plus d'un personnage par vidéo.
-- Tourne entre des angles différents : mécanique de gameplay (lampe torche, 5 indices, coop de 1 à 4, lobby de cirque, boutique), défi lancé aux joueurs, coulisses du développement (depuis 2024), astuce, psychologie de la peur, question à la communauté. Jamais deux vidéos de suite avec le même angle.
+- DEUX FORMATS SEULEMENT (choix de LabSleep), en alternance :
+  1. **Devlog / coulisses** : comment un élément du jeu a été fait (un monstre, une salle, une énigme, un script, un bug corrigé), raconté par LabSleep à la 1re personne. N'utilise QUE des faits donnés par LabSleep (idees.json, Lore sûr, notes « devlog » qu'il ajoute) : n'invente jamais une anecdote de développement, un chiffre ou une difficulté. Sans fait de devlog disponible, fais le format 2.
+  2. **Gameplay commenté** : un vrai moment de partie décrit tel qu'on le voit dans le clip choisi (regarde la planche d'images) : ce que fait le joueur, ce qu'il cherche, ce qui se passe ensuite. Le texte suit les images plan par plan ; ne décris rien qui n'est pas à l'écran.
+- Jamais deux vidéos de suite sur le même moment de jeu ou le même élément.
 
 ## Lore sûr
 - **Gregory** : bonnet VERT, pull rouge, sourire figé. Il traque le joueur dans le manoir et dit « We just want to help you ». Appelle Owen « Father » dans la cinématique.
