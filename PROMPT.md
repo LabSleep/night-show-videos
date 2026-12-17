@@ -1,7 +1,7 @@
 # Night Show : une vidéo TikTok par lancement (compte labsleepstudio, Metricool brand 4182833)
 Lancements 22 min avant chaque créneau ; créneaux : 10, 12, 14, 16, 18, 20 et 22 h (Paris). Une seule vidéo par lancement. Tout en ANGLAIS.
 
-0. Metricool getScheduledPosts : si un post a déjà été programmé à l'heure de ce créneau, arrête-toi. Vérifie avec getBrandSettings que le TikTok connecté est bien `labsleepstudio` ; sinon arrête-toi et dis-le.
+0. Si historique.json contient déjà une entrée avec le `creneau` de ce lancement (AAAA-MM-JJ HHh), arrête-toi. Sinon, regarde les stats TikTok des derniers jours avec Metricool (getAnalyticsAvailableMetrics puis getAnalyticsDataByMetrics, brand 4182833) : inspire-toi des sujets et hooks qui marchent le mieux. Pas de données : continue.
 1. `npm ci`. Lis historique.json (sujets et hooks déjà faits : ne jamais répéter) et regarde les clips d'assets/clips (planche d'images ffmpeg pour tout nouveau clip).
 2. Script de 70 à 90 mots, ton excité et nerveux, en alternant LORE et PSYCHOLOGIE DE L'HORREUR.
    - Hook choc en moins de 8 mots. LabSleep (l'avatar à couronne) ouvre TOUJOURS la vidéo et se présente vite, puis gameplay et cinématique. Fin OBLIGATOIRE, dite par la voix : « The Discord is in my bio. Join it to play! », avec l'overlay texte DISCORD IN BIO.
@@ -11,8 +11,10 @@ Lancements 22 min avant chaque créneau ; créneaux : 10, 12, 14, 16, 18, 20 et 
 4. Copie specs/demo.json en specs/<date-heure>.json et adapte-le : une scène toutes les 1 à 2 s, `word` = index du premier mot, `says` = ce mot, tempo 1.35. `frame:true` pour la cinématique. Varie clips, extraits, ordre et transitions (zoom, slide, shake) ; sfx : whoosh, whip, boom (vrais bruitages classiques de la banque Remotion ; n'en fabrique jamais).
 5. `scripts/render.sh specs/x.json out/x.mp4`, puis regarde une planche d'images : pas d'image noire ou figée, sous-titres lisibles, bon perso au bon moment. Corrige avant de continuer.
 6. `scripts/publish_media.sh out/x.mp4 <AAAA-MM-JJ-HHhMM>` met la vidéo en ligne et donne son URL ; vérifie qu'elle répond 200.
-7. Metricool createScheduledPost, TikTok, à l'heure du créneau (ou 5 min après maintenant si elle est passée), **autoPublish: false TOUJOURS** (LabSleep reçoit la notification, choisit le son et publie lui-même). Légende courte avec « Discord in bio to play » + 4 à 6 hashtags : #roblox #horrorgame #robloxhorror #nightshow + 1 ou 2 selon le sujet. tiktokData.isAigc: true (voix IA), commercialContentOwnBrand: true.
-8. Ajoute le sujet à historique.json, commit et push sur main. Résumé court : hook, sujet, lien Metricool, problèmes.
+7. ENVOI DANS TIKTOK PAR IFTTT : run_action, service_slug `tiktok`, slug `publish_draft`, account_id 462660197, fields {"video_url": "<URL de l'étape 6>"}. Un seul envoi par vidéo : 18 crédits sur 1 000 par mois, donc en cas de réponse incertaine vérifie get_activity_feed avant de relancer. LabSleep reçoit la vidéo dans sa boîte de réception TikTok, met le son et choisit brouillon ou publier.
+   - SECOURS seulement si IFTTT refuse ou s'il reste moins de 18 crédits (get_user_info) : Metricool createScheduledPost, TikTok, 5 min après maintenant, **autoPublish: false TOUJOURS**, tiktokData.isAigc true et commercialContentOwnBrand true. Dis-le dans le résumé.
+   - IFTTT n'envoie pas la légende : écris-la dans le résumé, dans un bloc à copier. Courte, avec « Discord in bio to play » + 4 à 6 hashtags : #roblox #horrorgame #robloxhorror #nightshow + 1 ou 2 selon le sujet. Rappelle d'activer l'étiquette « contenu généré par IA » dans TikTok.
+8. Ajoute {date, creneau, sujet, hook, psy, envoi} à historique.json, commit et push sur main (même après un envoi de secours). Résumé court : hook, sujet, légende à copier, crédits IFTTT restants, problèmes.
 
 ## Lore sûr
 - **Gregory** : bonnet VERT, pull rouge, sourire figé. Il traque le joueur dans le manoir et dit « We just want to help you ». Appelle Owen « Father » dans la cinématique.
