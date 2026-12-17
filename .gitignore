@@ -4,3 +4,4 @@ public/images/
 props.json
 out/
 voix/*.mp3
+__pycache__/
