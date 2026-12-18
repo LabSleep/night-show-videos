@@ -1,66 +1,74 @@
 [
- {
-  "date": "2026-12-17",
-  "sujet": "Gregory : We just want to help you + porte d'Owen",
-  "hook": "This monster just wants to help you.",
-  "psy": "l'incertitude entre ami et menace",
-  "creneau": "2026-12-17 10h",
-  "envoi": "brouillon TikTok (Chrome)"
- },
- {
-  "date": "2026-12-17",
-  "creneau": "2026-12-17 12h",
-  "sujet": "Le noir amplifie le réflexe de sursaut + manoir, lampe torche, 5 indices, Gregory",
-  "hook": "The dark makes you jump harder!",
-  "psy": "réflexe de sursaut plus fort dans l'obscurité (Grillon et al., 2007, PMC2093988)",
-  "envoi": "Metricool, notification à 12h00"
- },
- {
-  "date": "2026-12-17",
-  "creneau": "2026-12-17 14h",
-  "sujet": "Idée LabSleep 1 : jeu commencé en 2024, peaufiné depuis, sortie ce vendredi + manoir, marionnettes, Gregory, Owen",
-  "hook": "I started making this game in 2024!",
-  "psy": "aucun (vidéo lore/annonce)",
-  "envoi": "Metricool, notification à 14h00"
- },
- {
-  "date": "2026-12-17",
-  "creneau": "2026-12-17 16h",
-  "sujet": "Idée LabSleep 2 : avoir Jack en restant AFK dans la boutique (environ une fois par heure, très cher) + indice contre une vie",
-  "hook": "Want Jack in Night Show? Go AFK!",
-  "psy": "aucun (vidéo astuce)",
-  "envoi": "Metricool, notification à 16h00"
- },
- {
-  "date": "2026-12-17",
-  "creneau": "2026-12-17 18h",
-  "sujet": "Idée LabSleep 3 : le lore le plus fou (Henry, marionnettes, Gregory, porte fermée, Mr. Owen)",
-  "hook": "I made a horror game with the craziest lore!",
-  "psy": "aucun (vidéo lore)",
-  "envoi": "Metricool, notification à 18h00"
- },
- {
-  "date": "2026-12-17",
-  "creneau": "2026-12-17 20h",
-  "sujet": "Idée LabSleep 4 : défi partage (combien de joueurs ?) + lampe torche, manoir, 5 indices, solo ou jusqu'à 4. Sans réplique de monstre",
-  "hook": "How many players could Night Show get?",
-  "psy": "aucun (vidéo défi communauté)",
-  "envoi": "Metricool, notification à 18h35 (faite en avance à la demande de LabSleep)"
- },
- {
-  "date": "2026-12-17",
-  "creneau": "2026-12-17 22h",
-  "sujet": "Gameplay commenté : énigme de l'ordinateur (dossier SECRET verrouillé, indice « read the mail again », fond d'écran au chapeau gribouillé, deux fichiers). Code jamais montré",
-  "hook": "This computer has a locked folder.",
-  "psy": "aucun (gameplay commenté)",
-  "envoi": "Metricool, notification à 22h00"
- },
- {
-  "date": "2026-12-18",
-  "creneau": "2026-12-18 10h",
-  "sujet": "Gameplay commenté : marche dans le manoir à la lampe torche (0/5 indices), passage rapide à Jack puis retour à la lampe, la barre à l'éclair se vide, devient rouge à vide puis se recharge. Jour de sortie (« out today »)",
-  "hook": "Keep your eye on this little bar.",
-  "psy": "aucun (gameplay commenté)",
-  "envoi": "Metricool, notification à 10h00"
- }
+{
+"date": "2026-12-17",
+"sujet": "Gregory : We just want to help you + porte d'Owen",
+"hook": "This monster just wants to help you.",
+"psy": "l'incertitude entre ami et menace",
+"creneau": "2026-12-17 10h",
+"envoi": "brouillon TikTok (Chrome)"
+},
+{
+"date": "2026-12-17",
+"creneau": "2026-12-17 12h",
+"sujet": "Le noir amplifie le réflexe de sursaut + manoir, lampe torche, 5 indices, Gregory",
+"hook": "The dark makes you jump harder!",
+"psy": "réflexe de sursaut plus fort dans l'obscurité (Grillon et al., 2007, PMC2093988)",
+"envoi": "Metricool, notification à 12h00"
+},
+{
+"date": "2026-12-17",
+"creneau": "2026-12-17 14h",
+"sujet": "Idée LabSleep 1 : jeu commencé en 2024, peaufiné depuis, sortie ce vendredi + manoir, marionnettes, Gregory, Owen",
+"hook": "I started making this game in 2024!",
+"psy": "aucun (vidéo lore/annonce)",
+"envoi": "Metricool, notification à 14h00"
+},
+{
+"date": "2026-12-17",
+"creneau": "2026-12-17 16h",
+"sujet": "Idée LabSleep 2 : avoir Jack en restant AFK dans la boutique (environ une fois par heure, très cher) + indice contre une vie",
+"hook": "Want Jack in Night Show? Go AFK!",
+"psy": "aucun (vidéo astuce)",
+"envoi": "Metricool, notification à 16h00"
+},
+{
+"date": "2026-12-17",
+"creneau": "2026-12-17 18h",
+"sujet": "Idée LabSleep 3 : le lore le plus fou (Henry, marionnettes, Gregory, porte fermée, Mr. Owen)",
+"hook": "I made a horror game with the craziest lore!",
+"psy": "aucun (vidéo lore)",
+"envoi": "Metricool, notification à 18h00"
+},
+{
+"date": "2026-12-17",
+"creneau": "2026-12-17 20h",
+"sujet": "Idée LabSleep 4 : défi partage (combien de joueurs ?) + lampe torche, manoir, 5 indices, solo ou jusqu'à 4. Sans réplique de monstre",
+"hook": "How many players could Night Show get?",
+"psy": "aucun (vidéo défi communauté)",
+"envoi": "Metricool, notification à 18h35 (faite en avance à la demande de LabSleep)"
+},
+{
+"date": "2026-12-17",
+"creneau": "2026-12-17 22h",
+"sujet": "Gameplay commenté : énigme de l'ordinateur (dossier SECRET verrouillé, indice « read the mail again », fond d'écran au chapeau gribouillé, deux fichiers). Code jamais montré",
+"hook": "This computer has a locked folder.",
+"psy": "aucun (gameplay commenté)",
+"envoi": "Metricool, notification à 22h00"
+},
+{
+"date": "2026-12-18",
+"creneau": "2026-12-18 10h",
+"sujet": "Gameplay commenté : marche dans le manoir à la lampe torche (0/5 indices), passage rapide à Jack puis retour à la lampe, la barre à l'éclair se vide, devient rouge à vide puis se recharge. Jour de sortie (« out today »)",
+"hook": "Keep your eye on this little bar.",
+"psy": "aucun (gameplay commenté)",
+"envoi": "Metricool, notification à 10h00"
+},
+{
+"date": "2026-12-18",
+"creneau": "2026-12-18 12h",
+"sujet": "Gameplay commenté : le lobby du cirque avant le manoir (décoré pour Noël : sapin ; canon, cage, botte de foin ; stand Support Us à droite, Join the Group à gauche), puis la cinématique avec une silhouette en rouge au bout du couloir. Jour de sortie (« out today »). Sans avatar qui parle",
+"hook": "Before the mansion, there's this circus tent.",
+"psy": "aucun (gameplay commenté)",
+"envoi": "Metricool, notification à 12h00"
+}
 ]

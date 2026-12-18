@@ -1,0 +1,169 @@
+{
+ "voice": "voix/2026-12-18-12h00.mp3",
+ "words": "voix/2026-12-18-12h00.json",
+ "tempo": 1.2,
+ "maxGap": 0.16,
+ "tail": 0.6,
+ "ambiance": {
+  "src": "fumee-douce",
+  "opacity": 0.15
+ },
+ "scenes": [
+  {
+   "word": 0,
+   "says": "before",
+   "clip": "MarcheDirectionCamera.mp4",
+   "from": 1.5,
+   "transition": "zoom",
+   "zoom": 1.1,
+   "x": 0.25,
+   "y": 0.4,
+   "gamma": 1.1,
+   "sfx": "none",
+   "push": 0.1
+  },
+  {
+   "word": 7,
+   "says": "it's",
+   "clip": "MarcheDirectionCamera.mp4",
+   "from": 2.0,
+   "transition": "slide",
+   "x": 0.0,
+   "gamma": 1.05,
+   "grade": "warm",
+   "sfx": "whoosh",
+   "speed": 0.5
+  },
+  {
+   "word": 15,
+   "says": "you",
+   "clip": "MarcheDirectionCamera.mp4",
+   "from": 0.0,
+   "transition": "whip",
+   "zoom": 1.1,
+   "x": 0.19,
+   "y": 0.5,
+   "gamma": 1.1,
+   "sfx": "whip"
+  },
+  {
+   "word": 20,
+   "says": "a",
+   "clip": "MarcheDirectionCamera.mp4",
+   "from": 0.5,
+   "transition": "shake",
+   "zoom": 1.2,
+   "x": 0.74,
+   "y": 0.4,
+   "gamma": 1.1,
+   "grade": "cold",
+   "sfx": "whoosh"
+  },
+  {
+   "word": 26,
+   "says": "on",
+   "clip": "MarcheDirectionCamera.mp4",
+   "from": 2.3,
+   "transition": "drop",
+   "x": 0.95,
+   "gamma": 1.05,
+   "sfx": "whoosh",
+   "speed": 0.6
+  },
+  {
+   "word": 33,
+   "says": "on",
+   "clip": "MarcheDirectionCamera.mp4",
+   "from": 2.75,
+   "transition": "slide",
+   "x": 0.0,
+   "gamma": 1.05,
+   "grade": "warm",
+   "sfx": "whip",
+   "speed": 0.7
+  },
+  {
+   "word": 39,
+   "says": "then",
+   "clip": "Cutscene1.mp4",
+   "from": 1.25,
+   "transition": "glitch",
+   "x": 0.5,
+   "gamma": 1.4,
+   "sfx": "boom",
+   "frame": true
+  },
+  {
+   "word": 42,
+   "says": "a",
+   "clip": "Cutscene1.mp4",
+   "from": 2.1,
+   "transition": "iris",
+   "x": 0.5,
+   "gamma": 1.4,
+   "speed": 0.8,
+   "grade": "red",
+   "sfx": "whoosh",
+   "frame": true
+  },
+  {
+   "word": 53,
+   "says": "night",
+   "clip": "ClipGameplay2.mp4",
+   "from": 9.0,
+   "transition": "flash",
+   "zoom": 1.1,
+   "x": 0.5,
+   "gamma": 1.6,
+   "grade": "cold",
+   "sfx": "boom"
+  },
+  {
+   "word": 58,
+   "says": "the",
+   "clip": "pc-part.mp4",
+   "from": 5.0,
+   "transition": "zoomout",
+   "x": 0.3,
+   "gamma": 1.2,
+   "sfx": "whip"
+  },
+  {
+   "word": 64,
+   "says": "join",
+   "clip": "ClipGameplay2.mp4",
+   "from": 2.5,
+   "transition": "spin",
+   "x": 0.5,
+   "gamma": 1.6,
+   "grade": "mono",
+   "sfx": "whoosh"
+  }
+ ],
+ "overlays": [
+  {
+   "layer": "parasites-nb",
+   "word": 39,
+   "dur": 0.35
+  },
+  {
+   "fx": "redpulse",
+   "word": 45,
+   "dur": 0.7
+  },
+  {
+   "img": "images/GameLogo2.png",
+   "word": 54,
+   "dur": 1.1,
+   "width": 440,
+   "top": 220,
+   "anim": "drop"
+  },
+  {
+   "text": "DISCORD IN BIO",
+   "word": 59,
+   "dur": 2.6,
+   "top": 250
+  }
+ ]
+}
