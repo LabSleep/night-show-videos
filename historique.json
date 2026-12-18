@@ -54,5 +54,13 @@
   "hook": "This computer has a locked folder.",
   "psy": "aucun (gameplay commenté)",
   "envoi": "Metricool, notification à 22h00"
+ },
+ {
+  "date": "2026-12-18",
+  "creneau": "2026-12-18 10h",
+  "sujet": "Gameplay commenté : marche dans le manoir à la lampe torche (0/5 indices), passage rapide à Jack puis retour à la lampe, la barre à l'éclair se vide, devient rouge à vide puis se recharge. Jour de sortie (« out today »)",
+  "hook": "Keep your eye on this little bar.",
+  "psy": "aucun (gameplay commenté)",
+  "envoi": "Metricool, notification à 10h00"
  }
 ]

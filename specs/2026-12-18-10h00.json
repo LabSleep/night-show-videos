@@ -1,0 +1,187 @@
+{
+ "voice": "voix/2026-12-18-10h00.mp3",
+ "words": "voix/2026-12-18-10h00.json",
+ "tempo": 1.2,
+ "maxGap": 0.16,
+ "tail": 0.6,
+ "ambiance": {
+  "src": "fumee-montante",
+  "opacity": 0.18
+ },
+ "scenes": [
+  {
+   "word": 0,
+   "says": "keep",
+   "clip": "ClipGameplay2.mp4",
+   "from": 10.0,
+   "transition": "zoom",
+   "zoom": 1.5,
+   "x": 0.47,
+   "y": 0.8,
+   "gamma": 1.6,
+   "sfx": "none",
+   "push": 0.12
+  },
+  {
+   "word": 7,
+   "says": "i'm",
+   "clip": "ClipGameplay2.mp4",
+   "from": 7.0,
+   "transition": "slide",
+   "x": 0.45,
+   "gamma": 1.5,
+   "grade": "warm",
+   "sfx": "whoosh"
+  },
+  {
+   "word": 14,
+   "says": "zero",
+   "clip": "ClipGameplay2.mp4",
+   "from": 0.5,
+   "transition": "whip",
+   "zoom": 1.1,
+   "x": 0.115,
+   "y": 0.2,
+   "gamma": 1.6,
+   "grade": "mono",
+   "sfx": "whip"
+  },
+  {
+   "word": 19,
+   "says": "i",
+   "clip": "ClipGameplay2.mp4",
+   "from": 3.6,
+   "transition": "drop",
+   "zoom": 1.2,
+   "x": 0.55,
+   "y": 0.6,
+   "gamma": 1.6,
+   "sfx": "whoosh"
+  },
+  {
+   "word": 26,
+   "says": "then",
+   "clip": "ClipGameplay2.mp4",
+   "from": 5.0,
+   "transition": "flash",
+   "zoom": 2.2,
+   "x": 0.5,
+   "y": 0.86,
+   "gamma": 1.6,
+   "sfx": "whip"
+  },
+  {
+   "word": 31,
+   "says": "now",
+   "clip": "ClipGameplay2.mp4",
+   "from": 14.5,
+   "transition": "iris",
+   "x": 0.5,
+   "gamma": 1.6,
+   "grade": "cold",
+   "sfx": "whoosh"
+  },
+  {
+   "word": 38,
+   "says": "bar",
+   "clip": "ClipGameplay2.mp4",
+   "from": 12.4,
+   "transition": "shake",
+   "zoom": 1.6,
+   "x": 0.47,
+   "y": 0.8,
+   "gamma": 1.6,
+   "sfx": "whip"
+  },
+  {
+   "word": 40,
+   "says": "at",
+   "clip": "ClipGameplay2.mp4",
+   "from": 15.9,
+   "transition": "glitch",
+   "zoom": 1.6,
+   "x": 0.47,
+   "y": 0.8,
+   "gamma": 1.6,
+   "sfx": "boom"
+  },
+  {
+   "word": 46,
+   "says": "then",
+   "clip": "ClipGameplay2.mp4",
+   "from": 17.8,
+   "transition": "zoomout",
+   "zoom": 1.6,
+   "x": 0.47,
+   "y": 0.8,
+   "gamma": 1.6,
+   "sfx": "whoosh"
+  },
+  {
+   "word": 52,
+   "says": "night",
+   "clip": "MarcheDirectionCamera.mp4",
+   "from": 0.0,
+   "transition": "spin",
+   "x": 0.5,
+   "gamma": 1.1,
+   "sfx": "boom"
+  },
+  {
+   "word": 57,
+   "says": "the",
+   "clip": "Cutscene1.mp4",
+   "from": 7.5,
+   "transition": "whip",
+   "x": 0.5,
+   "gamma": 1.4,
+   "sfx": "whip",
+   "frame": true
+  },
+  {
+   "word": 63,
+   "says": "join",
+   "clip": "PersonnageQuiParleClip.mp4",
+   "from": 1.0,
+   "transition": "zoom",
+   "zoom": 1.2,
+   "y": 0.3,
+   "gamma": 1.1,
+   "sfx": "whoosh"
+  }
+ ],
+ "overlays": [
+  {
+   "img": "images/JackIcon.png",
+   "word": 22,
+   "dur": 1.1,
+   "width": 300,
+   "top": 260,
+   "anim": "pop"
+  },
+  {
+   "fx": "redpulse",
+   "word": 44,
+   "dur": 0.7
+  },
+  {
+   "layer": "parasites-nb",
+   "word": 40,
+   "dur": 0.35
+  },
+  {
+   "img": "images/GameLogo2.png",
+   "word": 55,
+   "dur": 1.0,
+   "width": 440,
+   "top": 200,
+   "anim": "drop"
+  },
+  {
+   "text": "DISCORD IN BIO",
+   "word": 58,
+   "dur": 2.6,
+   "top": 250
+  }
+ ]
+}
